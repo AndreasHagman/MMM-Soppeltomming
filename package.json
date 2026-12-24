@@ -1,0 +1,15 @@
+{
+	"name": "mmm-soppeltomming",
+	"version": "0.1.0",
+	"description": "Viser de neste tømmedagene fra en kalender i Home Assistant på MagicMirror",
+	"author": "Andreas Hagman",
+	"license": "MIT",
+	"main": "MMM-Soppeltomming.js",
+	"scripts": {
+		"test": "node --test"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"keywords": ["magicmirror", "home-assistant", "renovasjon"]
+}
